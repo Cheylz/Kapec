@@ -1,8 +1,2 @@
-
-
-Hello from main footer section
-
-Hello from main header section
-
 Hello from main
-
+menu greeting accepted
