@@ -1,2 +1,10 @@
+
 Hello
 promo banner
+
+Hello from main
+login form
+<<<<<<< HEAD
+
+=======
+>>>>>>> e32f7dd (f1: add login block)
