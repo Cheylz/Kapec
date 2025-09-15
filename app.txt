@@ -3,4 +3,8 @@ Hello from main
 menu greeting accepted
 
 login form
+<<<<<<< HEAD
 
+=======
+client-side validation
+>>>>>>> 4d14f22 (f2: login validation)
